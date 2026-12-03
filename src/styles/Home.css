@@ -1,0 +1,126 @@
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 450px;
+}
+
+.orbit {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.orbit-outer {
+  width: 380px;
+  height: 380px;
+  border: 1px dashed #c8b69b;
+  animation: rotate 35s linear infinite;
+}
+
+.orbit-inner {
+  width: 310px;
+  height: 310px;
+  border: 1px solid #d8cbb6;
+}
+
+.hero-monogram {
+  width: 250px;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eee8dc;
+  color: #292824;
+  font-size: 85px;
+  font-weight: 800;
+  letter-spacing: -8px;
+}
+
+.floating-card {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 22px;
+  border: 1px solid #e5e2da;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #292824;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.development-card {
+  top: 55px;
+  right: 0;
+}
+
+.security-card {
+  bottom: 65px;
+  left: 0;
+}
+
+.design-card {
+  bottom: 25px;
+  right: 0;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-visual {
+    height: 340px;
+  }
+
+  .orbit-outer {
+    width: 280px;
+    height: 280px;
+  }
+
+  .orbit-inner {
+    width: 230px;
+    height: 230px;
+  }
+
+  .hero-monogram {
+    width: 180px;
+    height: 180px;
+    font-size: 65px;
+  }
+
+  .floating-card {
+    padding: 12px;
+    font-size: 11px;
+  }
+
+  .development-card {
+    top: 20px;
+  }
+
+  .security-card {
+    bottom: 40px;
+  }
+
+  .design-card {
+    bottom: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-outer {
+    animation: none;
+  }
+}
