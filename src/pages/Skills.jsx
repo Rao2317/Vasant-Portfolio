@@ -37,7 +37,7 @@ import {
   FiTerminal,
 } from "react-icons/fi";
 
-import "../styles/skills.css";
+import "../styles/Skills.css";
 
 
 /* =========================================
